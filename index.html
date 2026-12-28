@@ -4,220 +4,229 @@
 <meta charset="utf-8">
 <title>Tanzeel Gazdar</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Odoo ERP functional consultant and former group finance manager.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<meta name="description" content="Odoo and Business Central consultant with ten years in finance and ERP roles. Multi-company setups, migrations and rescues, from gap analysis to go-live.">
+<meta property="og:title" content="Tanzeel Gazdar, ERP consultant">
+<meta property="og:description" content="ERP, set up by someone who has closed the books. Odoo and Business Central.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tanzeelgazdar.github.io/">
+<meta property="og:image" content="https://tanzeelgazdar.github.io/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14235c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314235c'/%3E%3Cpath d='M5 7h22v5H5zM13.500 7h5v19h-5z' fill='%23ffc24a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&family=Special+Gothic:wght@400..700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#24131f;--deep:#190c15;--lift:#38203184;--panel:#351e2f;--ink:#f8eef4;--soft:#cdb5c4;--line:#5b3a51;--teal:#43dccb;--rose:#f0a6c8;--paper:#f6e9f0;--plum:#714b67}
+:root{color-scheme:light;--sky:#14235c;--fs:#ffffff;--glow:#4a6bd8;--rule:#2b3d82;--ox:#0e1840;--red:#ffc24a;--oa:#14235c;--pale:#edf1fc;--line:#bccaf0;--bar:#8fb0ff;--dark:#0b1236;--dl:#cdd7f7;--dr:#33427f;--dm:#7f90cc;--h2:#6b4e12;--mid:#4b5684;--ul:#e09a12;--k1:#ffffff;--k2:#bccaf0;--rl:#b98620;--b1:#14235c;--b2:#ffffff;--pad:max(4.5vw,18px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,b.n{font-family:'Familjen Grotesk',Figtree,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.6vw,50px)}h3{font-size:23px;line-height:1.2}p{margin:0;max-width:62ch}
-a{color:var(--teal)}img{max-width:100%;display:block}
-.band{padding:clamp(52px,7vw,104px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;border:2px solid var(--teal);background:var(--teal);color:#0d2623;font:600 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
-.btn.alt{background:transparent;color:var(--teal)}
-:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ox);font:18px/1.5 'Special Gothic',Arial,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:'Special Gothic Expanded One','Arial Black',sans-serif;font-weight:400;margin:0;letter-spacing:-.025em}
+h2{font-size:clamp(33px,4.9vw,68px);line-height:1.02;text-wrap:balance}
+h3{margin:0;font-size:clamp(25px,2.5vw,34px);line-height:1.08;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}a{color:inherit}ul,dl,dd,ol{margin:0;padding:0;list-style:none}
+.band{padding:clamp(68px,9vw,140px) var(--pad)}.in{max-width:1320px;margin:auto}
+.lead{font-size:clamp(19px,1.7vw,23px);line-height:1.42;max-width:36em;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border:2px solid var(--ox);background:var(--ox);color:var(--btx,#fff);font:600 18px 'Special Gothic',Arial,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+.btn.alt{background:transparent;color:var(--ox)}
+@media(hover:hover){.btn:hover{background:var(--red);border-color:var(--red);color:var(--oa)}.btn.alt:hover{background:var(--ox);border-color:var(--ox);color:var(--btx,#fff)}}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+
+nav,.hero,#career,.a{color:var(--fs);--ox:var(--fs);--btx:var(--sky)}
+nav{position:sticky;top:0;z-index:9;background:var(--sky);padding:0 var(--pad);border-bottom:2px solid var(--rule)}
+nav .in{display:flex;align-items:center;gap:30px;height:64px}
+nav a{text-decoration:none;font-weight:600;font-size:17px;line-height:44px;white-space:nowrap}
+nav a:first-child{margin-right:auto;font:400 19px/44px 'Special Gothic Expanded One','Arial Black',sans-serif;letter-spacing:-.02em}
+nav a:not(:first-child):not(.go):hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+nav .go{background:var(--red);color:var(--oa);padding:0 18px}nav .go:hover{background:var(--fs);color:var(--sky)}
+@media(max-width:820px){nav a:not(:first-child):not(.go){display:none}}
+
+.hero{--s:clamp(39px,min(6.15vw,10.4vh),92px);background:radial-gradient(ellipse 46% 78% at 74% 48%,var(--glow),transparent) var(--sky);padding:0 var(--pad);overflow:hidden;position:relative;isolation:isolate}
+.hero .in{position:relative;min-height:min(calc(100svh - 66px),860px);display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,6vh,84px) 0 clamp(28px,6vh,72px)}
+.hero h1{font-size:var(--s);line-height:1.13;position:relative;width:max-content;max-width:100%}
+.hero h1::before{content:"";position:absolute;z-index:-2;left:-50vw;width:200vw;top:calc(var(--s)*-11.28);height:calc(var(--s)*15.8);background:repeating-linear-gradient(transparent 0 calc(var(--s)*1.13 - 2px),var(--rule) calc(var(--s)*1.13 - 2px) calc(var(--s)*1.13));pointer-events:none}
+.hero h1 span{display:block}
+.hero h1 .tot{position:relative;width:max-content}.tot::after{content:"";position:absolute;left:0;right:0;bottom:-.17em;height:.16em;border:solid var(--red);border-width:.06em 0;transform-origin:left;animation:rule .7s .35s cubic-bezier(.7,0,.2,1) both}
+@keyframes rule{from{transform:scaleX(0)}}
+.hero p{max-width:26em;font-size:clamp(19px,1.65vw,23px);line-height:1.4;margin-top:clamp(30px,5vh,52px);font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero img{position:absolute;z-index:-1;right:-3%;bottom:0;height:min(97%,820px);width:auto;max-width:none}
+@media(max-width:1100px) and (min-width:761px){.hero .in{min-height:0;padding:44px 0 56px}.hero img{height:auto;width:56%;right:-13%}.hero p{max-width:19em}}
+@media(max-width:760px){.hero .in{min-height:0;padding:36px 0 0}.hero{--s:clamp(34px,10.6vw,70px)}.hero p{margin-top:32px}.hero img{position:static;height:auto;width:min(108%,520px);margin:18px 0 0 auto;display:block}.acts .btn{flex:1 1 auto}}
+
+.t{margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:8px solid var(--ox);position:relative}
+.t::before{content:"";position:absolute;left:calc(50% - 4px);top:0;bottom:0;width:8px;background:var(--ox)}
+.t>*{padding:22px clamp(20px,3.4vw,52px) 22px 0}.t>:nth-child(even){padding:22px 0 22px clamp(24px,3.4vw,52px)}
+.t h3{font-size:clamp(21px,2vw,28px);padding-block:26px 14px!important}
+.t p{border-bottom:2px solid var(--line);font-size:clamp(18px,1.6vw,22px);line-height:1.35}
+.t .sum{border:0;font:400 clamp(20px,2.3vw,33px)/1.1 'Special Gothic Expanded One','Arial Black',sans-serif;letter-spacing:-.02em;padding-top:30px}
+.sum b{font-weight:400;display:inline;text-decoration:underline double var(--ul);text-decoration-thickness:3px;text-underline-offset:.2em}
+.t small{display:none}
+@media(max-width:640px){.t p{font-size:17px}.t>*{padding-right:16px}.t>:nth-child(even){padding-left:20px}.t .sum{font-size:18px}}
+
+#model{background:var(--dark);color:#fff}#model h2{max-width:15em}#model .lead{color:var(--dl)}
+#model h2 output{color:inherit;font-variant-numeric:tabular-nums}
+.lab{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(32px,4.5vw,76px);margin-top:clamp(40px,5vw,68px);align-items:start}
+.co{display:grid;grid-template-columns:120px minmax(0,1fr) 92px;gap:14px;align-items:center;margin-bottom:12px;font-weight:600}
+.co>b{text-align:right;font-variant-numeric:tabular-nums;font-size:20px}
+.co div{display:flex;height:clamp(52px,5.4vw,76px)}.co i{display:block;transition:width .55s cubic-bezier(.7,0,.2,1)}
+.co i:first-child{background:var(--bar)}.co i+i{background:repeating-linear-gradient(-45deg,var(--red) 0 7px,var(--h2) 7px 14px)}
+.key{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px;margin:20px 0 0 134px}.key span::before{content:"";display:inline-block;width:18px;height:18px;margin-right:9px;vertical-align:-3px;background:var(--bar)}.key span+span::before{background:repeating-linear-gradient(-45deg,var(--red) 0 4px,var(--h2) 4px 8px)}
+.ctl{display:grid;grid-template-columns:1fr 1fr;gap:20px 36px;margin-top:38px;padding-top:26px;border-top:2px solid var(--dr)}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-weight:600}.ctl output{font-variant-numeric:tabular-nums}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(var(--dm),var(--dm)) center/100% 4px no-repeat;cursor:grab}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:36px;background:var(--red);border:3px solid #fff}
+input[type=range]::-moz-range-thumb{width:20px;height:30px;border-radius:0;background:var(--red);border:3px solid #fff}
+.slip{background:#fff;color:var(--ox);padding:clamp(22px,2.4vw,34px)}
+.slip table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:17px;line-height:1.25}.slip th{font-weight:600;font-size:15px;color:var(--mid)}
+.slip td,.slip th{padding:12px 0 12px 12px;text-align:right;border-bottom:2px solid var(--line);font-variant-numeric:tabular-nums;vertical-align:top}.slip td:first-child,.slip th:first-child{text-align:left;padding-left:0}
+.slip tfoot td{font-weight:700;border-bottom:6px double var(--ul)}.slip{--btx:#fff}.slip .btn{width:100%;margin-top:22px}.slip p{font-size:16px;margin-top:16px;color:var(--mid)}
+@media(max-width:980px){.lab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.co{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin-bottom:16px}.co div{grid-row:2;grid-column:1/-1}.key{margin-left:0}.ctl{grid-template-columns:minmax(0,1fr)}}
+
+.wk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);margin-top:clamp(36px,4.6vw,64px)}
+.wk article{padding:clamp(24px,2.8vw,42px);display:flex;flex-direction:column;gap:14px;min-height:clamp(400px,40vw,560px)}
+.wk p{max-width:31em}.wk svg{display:block;width:100%;height:auto;max-height:290px;margin-bottom:auto}.wk .who{font-weight:600;font-size:16px}
+.a{grid-column:span 7;background:var(--sky)}.b{grid-column:span 5;background:var(--red);color:var(--oa)}.c{grid-column:span 5;background:var(--dark);color:#fff}.d{grid-column:span 7;background:var(--pale)}
+.wk h3{font-size:clamp(28px,3.1vw,44px);line-height:1.04}
+.mv{margin-bottom:auto;display:grid;gap:clamp(20px,2.4vw,34px)}.mv li{display:grid;gap:6px}.mv .big{font-size:clamp(23px,3.5vw,50px);line-height:1.1}.mv s{text-decoration-color:var(--ul);text-decoration-thickness:.085em}.mv span{font-size:17px}
+.free{margin-top:34px;font-size:clamp(19px,1.6vw,22px);max-width:44em}
+@media(max-width:900px){.wk article{grid-column:1/-1;min-height:0}.wk svg{margin-bottom:26px}.mv{margin-bottom:34px}}
+
+#how{background:var(--pale)}
+.st{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:clamp(36px,4.6vw,64px);border-top:8px solid var(--ox)}
+.st li{padding:22px 20px 0 0;position:relative}.st li::before{content:"";position:absolute;top:-8px;left:0;width:8px;height:30px;background:var(--ox)}.st li{padding-top:42px}.st b{display:block;font-size:22px;line-height:1.15;margin-bottom:8px}.st p{font-size:17px;line-height:1.4}
+@media(max-width:1000px){.st{grid-template-columns:minmax(0,1fr);border-top:0;border-left:8px solid var(--ox)}.st li{padding:0 0 28px 26px}.st li:last-child{padding-bottom:0}.st li::before{top:10px;left:0;width:18px;height:8px}}
+
+#career{background:var(--sky)}
+.tl{margin-top:clamp(36px,4.6vw,60px);border-top:2px solid var(--ox)}
+.tl li{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:28px;align-items:center;padding:15px 0;border-bottom:2px solid var(--rule)}
+.tl b{display:block;font-size:20px;line-height:1.2}.tl span{font-size:17px}
+.tk{position:relative;height:38px}.tk i{position:absolute;top:0;bottom:0;background:var(--ox)}.tk i.e{background:var(--red)}.tk em{position:absolute;top:0;font-style:normal;font-weight:600;font-size:17px;line-height:38px;white-space:nowrap}
+.ck{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-weight:600}.ck span::before{content:"";display:inline-block;width:18px;height:18px;margin-right:9px;vertical-align:-3px;background:var(--ox)}.ck span+span::before{background:var(--red)}
+@media(max-width:760px){.tl li{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+.qa{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(32px,6vw,100px);align-items:start}
+.qa h2{font-size:clamp(33px,3.9vw,54px)}
+.qa dl div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:2px solid var(--line)}.qa dl div:first-child{border-top:2px solid var(--line)}.qa dt{font-weight:700}
+@media(max-width:900px){.qa{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.qa dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+#contact{background:var(--red);color:var(--oa);--ox:var(--oa);--btx:var(--red)}#contact h2{font-size:clamp(42px,8.3vw,124px);line-height:.98;max-width:9.5em}
+#contact .lead{font-weight:500}
+.mail{display:inline-block;margin-top:clamp(32px,4vw,56px);font-weight:700;font-size:clamp(21px,4vw,52px);line-height:1.15;letter-spacing:-.02em;text-decoration-thickness:.07em;text-underline-offset:.16em;overflow-wrap:anywhere}
+#contact .btn:hover{background:var(--dark);border-color:var(--dark);color:#fff}#contact :focus-visible{outline-color:var(--ox)}
+footer{background:var(--dark);color:#fff;padding:26px var(--pad)}footer .in{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<nav aria-label="Main"><div class="in"><a href="#top">Tanzeel Gazdar</a><a href="#work">Projects</a><a href="#how">How I work</a><a href="#career">Career</a><a class="go" href="#contact">Email me</a></div></nav>
 
-<style>
-nav{position:sticky;top:0;z-index:5;background:var(--deep);padding:0 max(5vw,18px)}
-nav .in{display:flex;align-items:center;gap:26px;min-height:60px;overflow-x:auto}
-nav a{flex:none;color:var(--soft);text-decoration:none;font-weight:500;line-height:44px}nav a:first-child{color:var(--ink);font:700 21px/44px 'Familjen Grotesk',sans-serif;margin-right:auto}nav a:hover{color:var(--teal)}
-.hero{padding:0 max(5vw,18px);position:relative;background:var(--bg);overflow:hidden;isolation:isolate}
-.hero .shot{position:absolute;inset:0 0 0 46%;z-index:-1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
-.hero .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
-.hero .in{padding:clamp(56px,9vw,132px) 0 clamp(40px,6vw,84px)}
-.hero h1{font-size:clamp(48px,7.6vw,96px);letter-spacing:-.03em;line-height:.95}
-.hero p.role{font-size:clamp(21px,2.4vw,29px);line-height:1.3;color:var(--teal);margin:20px 0 18px;max-width:22ch;font-weight:500}
-.hero p.say{max-width:42ch;color:var(--ink)}
-.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
-.figs{background:var(--teal);color:#0b2422;padding:26px max(5vw,18px)}
-.figs .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.figs b.n{display:block;font-size:clamp(38px,5vw,60px)}.figs span{display:block;font-weight:500;line-height:1.35;margin-top:4px}
-@media(max-width:760px){.hero{display:flex;flex-direction:column;padding:0}.hero .shot{position:relative;inset:auto;height:min(92vw,440px);order:-1;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}.hero .in{padding:0 max(5vw,18px) 40px;margin-top:-56px;width:100%}.figs .in{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:first-child{margin-right:8px}}
-</style>
-<nav aria-label="Sections"><div class="in"><a href="#top">Tanzeel Gazdar</a><a href="#model">Try it</a><a href="#work">Projects</a><a href="#career">Career</a><a href="#ask">Terminal</a><a href="#contact">Contact</a></div></nav>
-<header class="hero" id="top">
-<div class="shot"><img src="1784299961650.png" alt="Tanzeel Gazdar in a dark suit and glasses, in an office with bookshelves"></div>
-<div class="in">
-<h1>Tanzeel<br>Gazdar</h1>
-<p class="role">Odoo ERP consultant who used to run the finance department</p>
-<p class="say">I spent ten years in finance and ERP roles, closing the books for five companies in Dubai along the way. Now I set up the systems that finance teams rely on.</p>
-<div class="acts"><a class="btn" href="#model">Run a company group</a><a class="btn alt" href="#contact">Get in touch</a></div>
+<header class="hero" id="top"><div class="in">
+<h1><span>ERP, set up by</span><span>someone who</span><span>has closed</span><span class="tot">the books.</span></h1>
+<p>I’m Tanzeel. I spent ten years in finance and ERP roles, then moved to the other side of the table. Now I set up Odoo and Business Central for companies that need their numbers to be right.</p>
+<div class="acts"><a class="btn" href="#contact">Talk about your project</a><a class="btn alt" href="#work">See my projects</a></div>
+<img src="portrait.webp" width="656" height="754" alt="Portrait of Tanzeel Gazdar in a dark suit and glasses">
+</div></header>
+
+<section class="band"><div class="in">
+<h2>I’ve worked both sides of the account.</h2>
+<div class="t">
+<h3>What I took from finance</h3><h3>What you get for it</h3>
+<p>I ran finance for five companies in retail, freight and hospitality.</p><p>Multi-company setups where inter-company sales and consolidation are part of the design.</p>
+<p>I had to finish month-end with the systems I was given.</p><p>Accounting workflows redesigned to make the close simpler.</p>
+<p>I rolled out Tally to 50+ people in stores, logistics and restaurants.</p><p>Training for the people who will use the system every day.</p>
+<p>I was the customer: SAP Business One, Mazars and a custom ERP.</p><p>Plain answers on what the software will and won’t do for you.</p>
+<p class="sum"><b>10 years in finance and ERP roles</b></p><p class="sum"><b>18 ERP projects since 2021</b></p>
 </div>
-</header>
-<section class="figs" aria-label="Key figures"><div class="in">
-<div><b class="n">10+</b><span>Odoo implementations in my current job</span></div>
-<div><b class="n">8</b><span>client groups behind them</span></div>
-<div><b class="n">3</b><span>Business Central projects led</span></div>
-<div><b class="n">15+</b><span>years across finance and ERP</span></div>
 </div></section>
 
-<style>
-#model{background:var(--paper);color:#2a1424}
-#model .lead{margin:16px 0 34px;font-size:19px}
-.scene{background:#e9cfdd;border-radius:14px 14px 0 0;overflow:hidden}
-.scene svg{display:block;width:100%;height:auto}
-.scene text{font:600 17px Figtree,sans-serif;fill:#2a1424}.scene .v{font:700 23px 'Familjen Grotesk',sans-serif}
-.box{animation:go 3.6s linear infinite}@keyframes go{from{transform:translateX(0)}to{transform:translateX(140px)}}
-.ctl{background:#2a1424;color:var(--ink);padding:24px clamp(18px,3vw,34px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;border-radius:0 0 14px 14px}
-.ctl label{display:flex;justify-content:space-between;gap:10px;font-weight:600}.ctl output{color:var(--teal);font:700 21px 'Familjen Grotesk',sans-serif}
-.ctl input{width:100%;height:44px;accent-color:var(--teal);margin:0;cursor:pointer}
-.res{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:42px}
-.bars{display:grid;gap:24px}.bars h4{margin:0 0 8px;font:600 18px Figtree,sans-serif}
-.row{display:grid;grid-template-columns:104px minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:15px;line-height:1.2;margin-top:6px}
-.row i{display:block;height:26px;border-radius:3px;background:#c79ab3;transition:width .35s;min-width:2px}.row.g i{background:#0c8076}.row b{text-align:right;font-size:17px;font-variant-numeric:tabular-nums}
-.jrn{background:#fff;border-radius:12px;padding:24px;align-self:start}.jrn table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
-.jrn td,.jrn th{padding:9px 0 9px 12px;border-bottom:1px solid #e6d3dd;text-align:right;font-variant-numeric:tabular-nums}.jrn td:first-child,.jrn th:first-child{text-align:left;padding-left:0}.jrn tfoot td{font-weight:700;border-bottom:3px double #2a1424}
-.jrn p{font-size:16px}#note{font-size:clamp(21px,2.4vw,27px);line-height:1.3;font-weight:600;margin-top:36px;max-width:46ch}
-.small{font-size:14px;color:#69475c;margin-top:16px}
-@media(max-width:820px){.ctl,.res{grid-template-columns:minmax(0,1fr)}.ctl{gap:12px}.scene{overflow-x:auto}.scene svg{min-width:680px}}
-</style>
 <section class="band" id="model"><div class="in">
-<h2>Three companies, one sale. How much did the group really earn?</h2>
-<p class="lead">A maker sells to a distributor, the distributor sells to a shop, and the shop sells to a customer. Each company books its own profit. Move the sliders and see what has to be cancelled out.</p>
-<div class="scene" tabindex="0" role="group" aria-label="Goods moving between three companies"><svg viewBox="0 0 1000 330" role="img" aria-label="A factory ships boxes to a warehouse, which ships to a shop, which sells to a customer">
-<rect width="1000" height="330" fill="#e9cfdd"/><path d="M0 190C140 140 260 172 400 150S700 120 1000 168V330H0Z" fill="#dcb8cb"/><rect y="236" width="1000" height="94" fill="#c698b1"/><rect y="236" width="1000" height="5" fill="#a87592"/>
-<g id="belt"></g>
-<g><path d="M52 236V130l44 30v-30l44 30v-30l44 30v76Z" fill="#714b67"/><path d="M140 236v-76l44 0v76Z" fill="#573650"/><path d="M62 134l5-74h17l5 98Z" fill="#573650"/><rect x="72" y="184" width="22" height="22" fill="#ffd9e8"/><rect x="106" y="184" width="22" height="22" fill="#ffd9e8"/><rect x="146" y="192" width="28" height="44" fill="#2a1424"/><circle cx="92" cy="44" r="12" fill="#f8eef4"/><circle cx="110" cy="30" r="17" fill="#f8eef4"/></g>
-<g><path d="M326 236V142l78-36 78 36v94Z" fill="#0c8076"/><path d="M404 106l78 36v94h-78Z" fill="#086259"/><rect x="352" y="166" width="104" height="70" fill="#07423d"/><path d="M352 178h104M352 190h104" stroke="#0c8076" stroke-width="3"/><g fill="#e3a76f"><rect x="362" y="208" width="28" height="28"/><rect x="394" y="208" width="28" height="28"/><rect x="378" y="180" width="28" height="28"/></g><g fill="#bd8149"><rect x="373" y="208" width="6" height="28"/><rect x="405" y="208" width="6" height="28"/><rect x="389" y="180" width="6" height="28"/></g></g>
-<g><rect x="606" y="122" width="150" height="114" fill="#f8eef4"/><rect x="722" y="122" width="34" height="114" fill="#dfc7d4"/><path d="M596 122h170l-10 34H606Z" fill="#d6498a"/><path d="M630 122h28l-3 34h-26ZM686 122h28l1 34h-27Z" fill="#fff"/><rect x="618" y="172" width="58" height="42" fill="#7fc9c2"/><path d="M618 214l30-42h14l-30 42Z" fill="#b5e4df"/><rect x="690" y="170" width="32" height="66" fill="#714b67"/><circle cx="715" cy="204" r="3" fill="#fff"/></g>
-<g><circle cx="902" cy="142" r="17" fill="#b9784f"/><path d="M884 141c-2-26 38-28 37 0-8-11-26-11-37 0Z" fill="#2a1424"/><path d="M880 236v-54c0-26 44-26 44 0v54Z" fill="#714b67"/><path d="M904 162c12 0 20 8 20 20v54h-20Z" fill="#573650"/><path d="M856 192h26v32h-26Z" fill="#d6498a"/><path d="M862 192c0-14 14-14 14 0" fill="none" stroke="#2a1424" stroke-width="3"/></g>
-<g text-anchor="middle"><text x="118" y="272">Maker</text><text class="v" x="118" y="302" id="p1"></text><text x="404" y="272">Distributor</text><text class="v" x="404" y="302" id="p2"></text><text x="681" y="272">Shop</text><text class="v" x="681" y="302" id="p3"></text><text x="900" y="272">Customer</text><text class="v" x="900" y="302" id="p4"></text></g>
-</svg></div>
-<div class="ctl">
-<div><label for="made">Units made and shipped<output id="oMade" for="made"></output></label><input type="range" id="made" min="100" max="1000" step="50" value="600"></div>
-<div><label for="sold">Units the shop has sold<output id="oSold" for="sold"></output></label><input type="range" id="sold" min="0" max="1000" step="50" value="400"></div>
-<div><label for="price">Shop price per unit<output id="oPrice" for="price"></output></label><input type="range" id="price" min="60" max="160" step="5" value="100"></div>
-</div>
-<p id="note" aria-live="polite"></p>
-<div class="res">
-<div class="bars" id="bars"></div>
-<div class="jrn"><h3>The consolidation entry</h3><div style="overflow-x:auto"><table><thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead><tbody id="je"></tbody><tfoot id="jt"></tfoot></table></div><p>In a good multi-company setup, the system knows which sales are internal, so this isn't rebuilt by hand every month.</p></div>
-</div>
-<p class="small">Sample numbers. Each unit costs the maker $40, goes to the distributor at $60 and to the shop at $80. Tax and overheads are left out.</p>
-</div></section>
+<h2 aria-live="polite"><span id="hd"></span></h2>
+<p class="lead">A maker sells to a distributor, who sells to a shop, and one family owns all three. Each books its profit when the goods move, even while they’re still on the shop’s shelf. Post the entry to put it right.</p>
+<div class="lab">
+<div><div id="cos"></div>
+<div class="key"><span>Earned from customers</span><span>Not earned yet</span></div>
+<div class="ctl"><div><label for="ship">Units shipped to the shop<output id="oS" for="ship"></output></label><input type="range" id="ship" min="100" max="1000" step="50" value="600"></div>
+<div><label for="sold">Units sold to customers<output id="oK" for="sold"></output></label><input type="range" id="sold" min="0" max="1000" step="50" value="400"></div></div></div>
+<div class="slip"><h3>The consolidation entry</h3>
+<table><thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead><tbody id="je"></tbody><tfoot id="jt"></tfoot></table>
+<button class="btn" id="post" type="button" aria-pressed="false">Post the entry</button>
+<p>In a good multi-company setup, nobody rebuilds this by hand every month. Sample figures: made for $40, sold on at $60, $80, then $100.</p></div>
+</div></div></section>
 
-<style>
-.wk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:40px}
-.wk article{padding:28px;border-radius:14px;background:var(--panel);grid-column:span 4;display:flex;flex-direction:column;gap:12px}
-.wk article:nth-child(1){grid-column:span 7;background:var(--plum)}.wk article:nth-child(2){grid-column:span 5;background:var(--paper);color:#2a1424}.wk article:nth-child(2) small{color:#0a6a61}
-.wk article:nth-child(-n+2) h3{font-size:clamp(27px,3.2vw,38px);line-height:1.1}.wk small{font-size:15px;color:var(--teal);font-weight:600;margin-top:auto;padding-top:10px}.wk article:nth-child(1) small{color:#9ff5ea}
-.free{margin-top:26px;color:var(--soft);max-width:80ch}
-@media(max-width:900px){.wk article,.wk article:nth-child(-n+2){grid-column:1/-1}}
-</style>
 <section class="band" id="work"><div class="in">
-<h2>Projects I've worked on</h2>
+<h2>Projects where the numbers had to work</h2>
 <div class="wk">
-<article><h3>Three companies in one Odoo system</h3><p>A Canadian consumer products group needed its companies to trade with each other and still report as one. I set up internal approvals, inter-company transactions, consolidation and an outside warehouse provider (3PL).</p><small>Odoo, multi-company</small></article>
-<article><h3>Fixing a setup that went wrong</h3><p>The first implementation was incorrect. I rebuilt inventory and accounting, corrected past entries and retrained users. In 2026 the client added two more companies.</p><small>Odoo, re-implementation</small></article>
-<article><h3>Moving a chemical manufacturer off Dynamics GP</h3><p>I led the functional side of a US manufacturer's move to Business Central.</p><small>Dynamics 365 Business Central</small></article>
-<article><h3>Accounting for 26 school branches</h3><p>Supply chain and accounting for a school network, controlled from one place.</p><small>Odoo, education</small></article>
-<article><h3>From QuickBooks Online to Odoo</h3><p>Migrated a US education company, including its custom reports.</p><small>Odoo, data migration</small></article>
+<article class="a"><svg viewBox="0 0 640 270" aria-hidden="true" id="g1"></svg><h3>Three companies in one Odoo system</h3><p>The companies trade with each other and still report as one. I set up approvals, inter-company transactions, consolidation and an outside warehouse provider.</p><p class="who">Consumer products group, Canada</p></article>
+<article class="b"><svg viewBox="0 0 440 270" aria-hidden="true" id="g2"></svg><h3>A wrong setup, put right</h3><p>I rebuilt inventory and accounting, corrected past entries and retrained the users. In 2026 the client came back with two more companies.</p><p class="who">Odoo re-implementation</p></article>
+<article class="c"><svg viewBox="0 0 440 270" aria-hidden="true" id="g3"></svg><h3>26 school branches, one central control</h3><p>Supply chain and accounting for a whole school network, run from one place.</p><p class="who">Education, Odoo</p></article>
+<article class="d"><ul class="mv"><li><div class="big"><s>Dynamics GP</s></div><div class="big">Business Central</div><span>Chemical manufacturer, USA</span></li><li><div class="big"><s>QuickBooks Online</s></div><div class="big">Odoo</div><span>Education company, USA, with its custom reports</span></li></ul><h3>Old system out, new one in</h3><p>The data is the part people underestimate. I map it, test it with your team and train them before the switch.</p></article>
 </div>
-<p class="free">Freelance Odoo work: Assistematic (UK), Jami Partners (Dubai), Latifia Dairies and Multi Business (Comoros).</p>
+<p class="free">I also take on freelance Odoo work. Clients include Assistematic in the UK, Jami Partners in Dubai, Latifia Dairies, and Multi Business in Comoros.</p>
 </div></section>
 
-<style>
-#career{background:var(--deep)}
-.tl{margin-top:38px;display:grid;gap:4px}.tl div.j{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:24px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
-.tl strong{display:block;font-size:18px;line-height:1.3}.tl span{color:var(--soft);font-size:15px}
-.tk{position:relative;height:34px}.tk i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--rose)}.tk i.e{background:var(--teal)}.tk em{position:absolute;top:5px;font-style:normal;font-size:15px;line-height:24px;white-space:nowrap;color:var(--ink)}
-.key{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px;color:var(--soft)}.key b{font-weight:600;color:var(--rose)}.key b+b{color:var(--teal)}
-.cr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:52px}.cr ul{list-style:none;margin:12px 0 0;padding:0;color:var(--soft)}.cr li{padding:5px 0}
-@media(max-width:720px){.tl div.j{grid-template-columns:minmax(0,1fr);gap:8px}.cr{grid-template-columns:minmax(0,1fr)}}
-</style>
+<section class="band" id="how"><div class="in">
+<h2>One person from first call to go-live</h2>
+<ol class="st"><li><b>Understand</b><p>Requirements and a gap analysis against how you work today.</p></li><li><b>Design</b><p>A written solution you can question before anything is built.</p></li><li><b>Configure</b><p>Standard features first. Custom addons where they earn their place.</p></li><li><b>Migrate</b><p>Your data, mapped, moved and compared with the old system.</p></li><li><b>Test and train</b><p>Your own team tries it on real cases before it counts.</p></li><li><b>Go live</b><p>Support after the switch, while your team settles in.</p></li></ol>
+</div></section>
+
 <section class="band" id="career"><div class="in">
-<h2>From the finance desk to the ERP side</h2>
-<p class="key"><b>Finance and ERP roles</b><b>ERP consulting</b></p>
-<div class="tl" id="tl"></div>
-<div class="cr">
-<div><h3>Platforms</h3><ul><li>Odoo v11 to v19</li><li>Dynamics 365 Business Central</li><li>SAP Business One</li><li>Tally</li></ul></div>
-<div><h3>Qualifications</h3><ul><li>Odoo Functional Certification, v14 and v15</li><li>Dynamics 365 Fundamentals (ERP)</li><li>MBA Finance, ILMA University, 2020</li><li>BCom, University of Karachi, 2010</li></ul></div>
-<div><h3>Languages</h3><ul><li>English, professional</li><li>Urdu, native</li><li>Arabic, basic</li></ul></div>
-</div>
+<h2>Finance first, then ERP</h2>
+<div class="ck"><span>Finance and ERP roles</span><span>ERP consulting</span></div>
+<ul class="tl" id="tl"></ul>
 </div></section>
 
-<style>
-#ask .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
-#ask p{margin-top:16px;color:var(--soft)}
-.sug{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.sug button{min-height:44px;padding:0 16px;border-radius:7px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px 'JetBrains Mono',monospace;cursor:pointer}.sug button:hover{border-color:var(--teal);color:var(--teal)}
-.term{background:#120810;border:1px solid var(--line);border-radius:12px;overflow:hidden;font:15px/1.65 'JetBrains Mono',ui-monospace,monospace}
-.term header{background:var(--panel);padding:10px 18px;color:var(--soft)}
-#out{height:330px;overflow-y:auto;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}#out .c{color:var(--teal);margin-top:10px}#out .c:first-child{margin-top:0}
-.term form{display:flex;align-items:center;gap:10px;padding:0 18px;border-top:1px solid var(--line)}.term input{flex:1;height:52px;background:none;border:0;color:var(--ink);font:16px 'JetBrains Mono',monospace;outline-offset:-3px}.term form span{color:var(--rose)}
-@media(max-width:820px){#ask .in{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="ask"><div class="in">
-<div><h2>Prefer a command line?</h2><p>Type a command, or press one of these. Type help to see them all.</p><div class="sug" id="sug"></div></div>
-<div class="term"><header>tanzeel@karachi: ~</header><div id="out" role="log" aria-live="polite" tabindex="0" aria-label="Terminal output"></div><form id="tf"><span aria-hidden="true">$</span><input id="cmd" aria-label="Type a command" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="help"></form></div>
+<section class="band"><div class="in qa">
+<div><h2>For recruiters in a hurry</h2><p class="lead">There’s a two-page version of this too.</p><div class="acts"><a class="btn" href="mailto:tanzeel.ghazdar@gmail.com?subject=Your%20resume">Ask for my resume</a></div></div>
+<dl><div><dt>Based in</dt><dd>Karachi, Pakistan. Open to remote roles and relocation.</dd></div>
+<div><dt>Platforms</dt><dd>Odoo v11 to v19, Dynamics 365 Business Central, SAP Business One, Tally</dd></div>
+<div><dt>Odoo modules</dt><dd>Accounting, Inventory, Purchase, Sales, CRM, Manufacturing, POS, eCommerce, Project, HR and Payroll</dd></div>
+<div><dt>Certified</dt><dd>Odoo Functional Certification, v14 and v15. Dynamics 365 Fundamentals (ERP).</dd></div>
+<div><dt>Degrees</dt><dd>MBA in Finance, ILMA University, 2020. BCom, University of Karachi, 2010.</dd></div>
+<div><dt>Also useful</dt><dd>SQL reporting, UAE VAT, IFRS statements, and custom Odoo addons built with AI tools</dd></div>
+<div><dt>Languages</dt><dd>English (professional), Urdu (native), Arabic (basic)</dd></div></dl>
 </div></section>
 
-<style>
-#contact{background:var(--teal);color:#0b2422}#contact h2{font-size:clamp(38px,6.4vw,76px);max-width:14ch}
-#contact p{font-size:20px;margin:20px 0 30px}#contact .mail{display:inline-block;font:700 clamp(21px,3.7vw,42px)/1.2 'Familjen Grotesk',sans-serif;color:#0b2422;overflow-wrap:anywhere}
-#contact .btn{background:#24131f;border-color:#24131f;color:var(--ink)}#contact .btn.alt{background:transparent;color:#0b2422}
-footer{background:var(--deep);color:var(--soft);padding:26px max(5vw,18px);font-size:15px}
-</style>
 <section class="band" id="contact"><div class="in">
-<h2>Got books that don't add up?</h2>
-<p>I'm open to remote roles and relocation. Tell me about your ERP project or the role you're filling.</p>
+<h2>Bring me the books that won’t balance.</h2>
+<p class="lead">Tell me what you run today and what isn’t working, or send me the role you’re filling.</p>
 <a class="mail" href="mailto:tanzeel.ghazdar@gmail.com">tanzeel.ghazdar@gmail.com</a>
 <div class="acts"><button class="btn" id="copy" type="button">Copy email address</button><a class="btn alt" href="https://www.linkedin.com/in/tanzeelgazdar">LinkedIn profile</a></div>
 </div></section>
-<footer><div class="in">Tanzeel Gazdar, Karachi, Pakistan</div></footer>
+<footer><div class="in"><span>Tanzeel Gazdar</span><span>Karachi, Pakistan</span></div></footer>
 
 <script>
 {
-const $=i=>document.getElementById(i),usd=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
+const $=i=>document.getElementById(i),usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+let posted=false;
+$('cos').innerHTML=['Maker','Distributor','Shop'].map((n,i)=>`<div class="co"><span>${n}</span><div><i id="r${i}"></i><i id="u${i}"></i></div><b id="v${i}"></b></div>`).join('');
 const draw=()=>{
- const S=+$('made').value;if(+$('sold').value>S)$('sold').value=S;
- const K=+$('sold').value,P=+$('price').value,left=S-K;
- $('oMade').textContent=S;$('oSold').textContent=K;$('oPrice').textContent='$'+P;
- $('p1').textContent='sells '+usd(60*S);$('p2').textContent='sells '+usd(80*S);$('p3').textContent='sells '+usd(P*K);$('p4').textContent='pays '+usd(P*K);
- const rows=[['Sales',140*S+P*K,P*K],['Profit',40*S+(P-80)*K,(P-40)*K],['Stock value',80*left,40*left]];
- const top=Math.max(...rows.flatMap(r=>[Math.abs(r[1]),Math.abs(r[2])]),1);
- $('bars').innerHTML=rows.map(r=>`<div><h4>${r[0]}</h4>`+[['Added up',r[1],''],['Real group',r[2],' g']].map(x=>`<div class="row${x[2]}"><span>${x[0]}</span><span><i style="width:${Math.abs(x[1])/top*100}%"></i></span><b>${usd(x[1])}</b></div>`).join('')+'</div>').join('');
- const je=[['Inter-company sales',140*S,0],['Cost of sales',0,100*S+40*K],['Stock (profit not yet earned)',0,40*left]].filter(r=>r[1]||r[2]);
- $('je').innerHTML=je.map(r=>`<tr><td>${r[0]}</td><td>${r[1]?usd(r[1]):''}</td><td>${r[2]?usd(r[2]):''}</td></tr>`).join('');
- $('jt').innerHTML=`<tr><td>Balanced</td><td>${usd(140*S)}</td><td>${usd(100*S+40*K+40*left)}</td></tr>`;
- $('note').textContent=left?`Added up, the three books overstate profit by ${usd(40*left)}. That is the mark-up on ${left} units still sitting in the shop.`:`Everything is sold, so profit is right. But added-up sales are still ${usd(140*S)} too high.`;
+ const S=+$('ship').value;if(+$('sold').value>S)$('sold').value=S;
+ const K=+$('sold').value,left=S-K,un=40*left;
+ $('oS').textContent=S;$('oK').textContent=K;
+ [[20*K,20*left],[20*K,20*left],[20*K,0]].forEach(([r,u],i)=>{if(posted)u=0;$('r'+i).style.width=r/200+'%';$('u'+i).style.width=u/200+'%';$('v'+i).textContent=usd(r+u)});
+ $('hd').textContent=posted?`Posted. The group really earned ${usd(60*K)}.`:left?`${usd(un)} of this group’s profit isn’t real.`:`Everything is sold, so all ${usd(60*K)} of profit is real.`;
+ $('je').innerHTML=[['Inter-company sales',140*S,0],['Cost of sales',0,100*S+40*K],['Stock: profit not yet earned',0,un]].filter(r=>r[1]||r[2]).map(r=>`<tr><td>${r[0]}</td><td>${r[1]?usd(r[1]):''}</td><td>${r[2]?usd(r[2]):''}</td></tr>`).join('');
+ $('jt').innerHTML=`<tr><td>Total</td><td>${usd(140*S)}</td><td>${usd(100*S+40*K+un)}</td></tr>`;
+ $('post').textContent=posted?'Undo the entry':'Post the entry';$('post').setAttribute('aria-pressed',posted);
 };
-for(const i of['made','sold','price'])$(i).addEventListener('input',draw);
-const bx=(x,d)=>`<g class="box" style="animation-delay:${d}s"><rect x="${x}" y="212" width="24" height="24" fill="#e3a76f"/><rect x="${x+9}" y="212" width="6" height="24" fill="#bd8149"/></g>`;
-$('belt').innerHTML=[182,456].map(x=>bx(x,0)+bx(x,-1.2)+bx(x,-2.4)).join('');
+for(const i of['ship','sold'])$(i).addEventListener('input',()=>{posted=false;draw()});
+$('post').addEventListener('click',()=>{posted=!posted;draw()});
 draw();
 
-const J=[['Account Executive & SAP B1 Support','Imtiaz Super Market',2011.17,2012.17,'2011 to 2012',0],['Deputy Manager Finance & ERP Administrator','Dany Technologies',2012.33,2016.17,'2012 to 2016',0],['Finance Manager & ERP Project Lead','Fahim, Nanji & DeSouza (FND)',2016.17,2018.75,'2016 to 2018',0],['Group Finance Manager & ERP Lead','Multi Dimension Group, Dubai',2018.75,2021.17,'2018 to 2021',0],['ERP Functional Consultant, Odoo','Intelliversal Solutions',2021.17,2022.12,'2021 to 2022',1],['Senior Consultant, Business Central','TechVentures Global, Dubai, remote',2022.17,2022.62,'2022',1],['Principal ERP Consultant, Odoo','e-Bizsoft, USA, remote',2022.67,2027,'2022 to now',1]];
+const sheet=(x,y,w,h,f,l,n)=>`<g><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>${Array.from({length:n},(_,i)=>`<path d="M${x+14} ${y+34+i*22}H${x+w-14}" stroke="${l}" stroke-width="3"/>`).join('')}</g>`;
+$('g1').innerHTML=sheet(0,0,150,196,'var(--k1)','var(--k2)',7)+sheet(92,34,150,196,'var(--red)','var(--rl)',7)+sheet(184,68,150,196,'var(--dark)','var(--dm)',7)
+ +`<path d="M364 135h62M404 113l24 22-24 22" fill="none" stroke="var(--fs)" stroke-width="8"/>`+sheet(456,8,184,256,'#fff','var(--line)',8)+`<path d="M470 222h156M470 234h156" stroke="var(--ul)" stroke-width="5"/>`;
+let q='';for(let r=0;r<5;r++)for(let c=0;c<8;c++){const x=c*55,y=r*54,off=(c*7+r*5)%6;const k=c<4?[(off-2)*4,(r*c%3-1)*7,(off-3)*9]:[0,0,0];q+=`<rect x="${x+4}" y="${y+4}" width="42" height="42" fill="${c<4?'var(--b1)':'var(--b2)'}" transform="translate(${k[0]} ${k[1]}) rotate(${k[2]} ${x+25} ${y+25})"/>`}
+$('g2').setAttribute('viewBox','-16 -14 460 292');$('g2').innerHTML=q;
+let d='';for(let i=0;i<26;i++){const o=i>=10,n=o?16:10,a=(o?i-10:i)/n*Math.PI*2+(o?.2:0),R=o?124:72,x=220+Math.cos(a)*R*1.6,y=135+Math.sin(a)*R;d=`<path d="M220 135L${x} ${y}" stroke="var(--dr)" stroke-width="3"/>`+d+`<rect x="${x-10}" y="${y-10}" width="20" height="20" fill="var(--bar)"/>`}
+$('g3').setAttribute('viewBox','6 -4 428 278');$('g3').innerHTML=d+'<rect x="190" y="105" width="60" height="60" fill="var(--red)"/>';
+
+const J=[['Account Executive and SAP B1 Support','Imtiaz Super Market',2011.17,2012.17,'2011 to 2012',0],['Deputy Manager Finance and ERP Administrator','Dany Technologies',2012.33,2016.17,'2012 to 2016',0],['Finance Manager and ERP Project Lead','Fahim, Nanji & DeSouza',2016.17,2018.75,'2016 to 2018',0],['Group Finance Manager and ERP Lead','Multi Dimension Group, Dubai',2018.75,2021.17,'2018 to 2021',0],['ERP Functional Consultant, Odoo','Intelliversal Solutions',2021.17,2022.12,'2021 to 2022',1],['Senior Consultant, Business Central','TechVentures Global, Dubai, remote',2022.17,2022.62,'2022',1],['Principal ERP Consultant, Odoo','e-Bizsoft, USA, remote',2022.67,2027,'2022 to now',1]].reverse();
 const pc=y=>(y-2011)/16*100;
-$('tl').innerHTML=J.map(j=>{const l=pc(j[2]),r=pc(j[3]);const lab=r<72?`left:calc(${r}% + 10px)`:`right:calc(${100-l}% + 10px)`;return `<div class="j"><div><strong>${j[0].replace('&','&amp;')}</strong><span>${j[1].replace('&','&amp;')}</span></div><div class="tk"><i class="${j[5]?'e':''}" style="left:${l}%;width:${r-l}%"></i><em style="${lab}">${j[4]}</em></div></div>`}).join('');
+$('tl').innerHTML=J.map(j=>{const l=pc(j[2]),r=pc(j[3]),lab=r<66?`left:calc(${r}% + 12px)`:`right:calc(${100-l}% + 12px)`;return `<li><div><b>${j[0]}</b><span>${j[1].replace('&','&amp;')}</span></div><div class="tk"><i class="${j[5]?'e':''}" style="left:${l}%;width:${r-l}%"></i><em style="${lab}">${j[4]}</em></div></li>`}).join('');
 
-const A={
-help:'whoami     who I am\nskills     what I can do\nprojects   what I have built\nplatforms  systems I know\ncareer     where I have worked\ncerts      certificates and degrees\ncontact    how to reach me\nhire       why you might want to\nclear      empty the screen',
-whoami:'Tanzeel Gazdar, Odoo ERP functional consultant in Karachi.\nBefore that, group finance manager for five companies in Dubai.',
-skills:'Requirements and gap analysis\nMulti-company setup and consolidation\nInventory, purchasing, sales, POS and manufacturing in Odoo\nData migration, user acceptance testing, training and go-live\nMonth-end close, job costing, UAE VAT and IFRS statements\nCustom Odoo addons, built with AI tools',
-projects:'Canadian group     three companies in one Odoo system\nRescue project     rebuilt inventory and accounting\nUS manufacturer    Dynamics GP to Business Central\nSchool network     26 branches on Odoo\nUS education firm  QuickBooks Online to Odoo',
-platforms:'Odoo v11 to v19\nDynamics 365 Business Central\nSAP Business One\nTally',
-career:J.slice().reverse().map(j=>j[4].padEnd(14)+j[0]+'\n'+' '.repeat(14)+j[1]).join('\n'),
-certs:'Odoo Functional Certification, v14 and v15\nDynamics 365 Fundamentals (ERP)\nMBA Finance, 2020\nBCom, 2010\nCA Foundation, ICAP, 2009',
-contact:'Email     tanzeel.ghazdar@gmail.com\nLinkedIn  linkedin.com/in/tanzeelgazdar',
-hire:'Checking requirements...\n[ok] understands debits and credits\n[ok] understands Odoo\n[ok] can explain one to the other\n\nNext step: tanzeel.ghazdar@gmail.com',
-ls:'about  projects  career  certs  contact',sudo:'Nice try. Access rights are set by the administrator.'};
-A.about=A.whoami;A.email=A.contact;
-const put=(t,c)=>{const d=document.createElement('div');if(c)d.className=c;d.textContent=t;$('out').append(d);$('out').scrollTop=$('out').scrollHeight};
-const run=t=>{const k=t.trim().toLowerCase();if(!k)return;if(k==='clear'){$('out').textContent='';return}put('$ '+t.trim(),'c');const w=k.split(/\s+/)[0];put(Object.hasOwn(A,k)?A[k]:Object.hasOwn(A,w)?A[w]:'Command not found: '+t.trim()+'\nType help to see what works.')};
-const hist=[];let at=0;
-$('tf').addEventListener('submit',e=>{e.preventDefault();const v=$('cmd').value;if(v.trim()){hist.push(v);at=hist.length}run(v);$('cmd').value=''});
-$('cmd').addEventListener('keydown',e=>{if(e.key==='ArrowUp'&&at>0){e.preventDefault();$('cmd').value=hist[--at]}else if(e.key==='ArrowDown'&&at<hist.length){e.preventDefault();$('cmd').value=hist[++at]||''}});
-$('sug').innerHTML=['hire','skills','projects','career','contact'].map(c=>`<button type="button" data-c="${c}">${c}</button>`).join('');
-$('sug').addEventListener('click',e=>{const b=e.target.closest('button');if(b)run(b.dataset.c)});
-run('whoami');run('hire');
-
-$('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('tanzeel.ghazdar@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email address',2500)});
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('tanzeel.ghazdar@gmail.com');b.textContent='Email address copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email address',2500)});
 }
 </script>
 </body>
